@@ -17,7 +17,7 @@ const Footer = () => {
             <>
               Red Tetris Game © 2024 |
               <a
-                href="https://github.com/jesuisstan/tetris-game"
+                href="https://github.com/cyberstank/tetris-game"
                 className={styles.footerLink}
                 target="_blank"
                 rel="noopener noreferrer"
