@@ -33,7 +33,7 @@ describe('Footer Component', () => {
     expect(githubLink).toBeInTheDocument();
     expect(githubLink).toHaveAttribute(
       'href',
-      'https://github.com/jesuisstan/tetris-game'
+      'https://github.com/cyberstank/tetris-game'
     );
   });
 });
